@@ -1,0 +1,11 @@
+{
+  "name": "Caisse Cyber",
+  "short_name": "Caisse",
+  "description": "Gestion de caisse, stock et crédits pour cybercafé",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a"
+}

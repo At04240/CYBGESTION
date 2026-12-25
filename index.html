@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <title>Caisse Cyber — Gestion Pro</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+    <span>Caisse Cyber</span>
+    <span class="brand-badge">PRO</span>
+    <span id="syncStatus" class="sync-pill" onclick="syncCloud(false)" title="Cliquer pour synchroniser"><span class="sync-dot off"></span>Local</span>
+  </div>
+  <div id="who"></div>
+</header>
+
+<main id="m"></main>
+<nav id="n"></nav>
+
+<script src="app.js"></script>
+</body>
+</html>
